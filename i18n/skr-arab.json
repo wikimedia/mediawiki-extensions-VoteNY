@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-voteny-summary": "VoteNY API ماڈیول",
+	"apihelp-voteny-param-what": "کرݨ آلی کارروائی؛ درست قدراں 'vote' (ساوا ووٹ باکس)، 'multi' (ووٹ ستارے) یا 'delete' (پہلے ݙتا ووٹ مٹاؤ) ہِن",
+	"apihelp-voteny-param-pageId": "صفحہ ID جتھاں ووٹ باکس/ستارے ہِن",
+	"apihelp-voteny-param-voteValue": "1 تے 5 دے وچ عددی ووٹ قدر",
+	"apihelp-voteny-param-type": "ووٹ ستارے (VoteStars PHP کلاس) سݙݨ کیتے اینکوں 'stars' لاؤ، نہ تاں ساوا ووٹ باکس (Vote PHP کلاس) ورتیا ویندے",
+	"apihelp-voteny-example-1": "ID ڳݨتری 666 آلے صفحے کیتے ووٹ پاؤ",
+	"apihelp-voteny-example-2": "ID ڳݨتری 666 آلے صفحے توں اپݨا ووٹ مٹاؤ",
+	"apihelp-voteny-example-3": "ID ڳݨتری 666 آلے صفحے کیتے ووٹ پاؤ (5 وچوں 3 ستارے)",
+	"apihelp-voteny-example-4": "ID ڳݨتری 666 آلے صفحے توں اپݨا ووٹ مٹاؤ جیڑھا ستارہ درجہ بندی ورتیندے",
+	"apihelp-voteny-example-5": "ID ڳݨتری 666 آلے صفحے کیتے ووٹ پاؤ (5 وچوں 4 ستارے)، اپݨا پچھلا ووٹ مٹا تے",
+	"voteny-desc": "<code>&lt;vote&gt;</code> ٹیگ نال JavaScript بنیاد ووٹنگ",
+	"voteny-link": "ووٹ ݙیو",
+	"voteny-unvote-link": "ووٹ واپس گھنو",
+	"voteny-community-score": "کمیونٹی سکور: '''$1'''",
+	"voteny-ratings": "{{PLURAL:$1|ہک درجہ بندی|$1 درجہ بندیاں}}",
+	"voteny-remove": "ہٹاؤ",
+	"voteny-gave-this": "تساں ایندے کوں $1 ݙتا",
+	"voteny-votes": "{{PLURAL:$1|ہک ووٹ|$1 ووٹ}}",
+	"topratings": "سرفہرست درجہ بند ورقے",
+	"topratings-no-pages": "کوئی سرفہرست درجہ بند ورقہ کائنی۔",
+	"action-voteny": "صفحیاں کوں ووٹ پاؤ",
+	"right-voteny": "صفحاں تے ووٹ ݙیوو"
+}
